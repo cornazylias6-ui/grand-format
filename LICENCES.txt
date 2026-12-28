@@ -1,0 +1,8 @@
+Grand Format utilise :
+- Mediabunny, MPL-2.0, https://github.com/Vanilagy/mediabunny
+- TensorFlow.js, Apache-2.0, https://github.com/tensorflow/tfjs
+- Real-ESRGAN (realesr-general-x4v3, RealESRGAN_x4plus), BSD-3-Clause, Copyright (c) 2021 Xintao Wang, https://github.com/xinntao/Real-ESRGAN
+- GFPGAN v1.4, Apache-2.0, https://github.com/TencentARC/GFPGAN (poids convertis en 8 bits)
+- facexlib (RetinaFace), MIT, https://github.com/xinntao/facexlib
+- AMD FidelityFX Super Resolution 1, MIT, https://github.com/GPUOpen-Effects/FidelityFX-FSR
+- Figtree et Instrument Serif, SIL Open Font License 1.1
